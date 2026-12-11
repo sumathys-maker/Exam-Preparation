@@ -1,0 +1,9 @@
+{
+  "name": "ExamPulse — 90-Day Exam Prep Planner",
+  "short_name": "ExamPulse",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#4f46e5",
+  "description": "3-month multi-subject daily study planner with time-allotment charts and repeated exam question prioritization."
+}

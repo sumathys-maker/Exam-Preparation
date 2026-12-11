@@ -1,0 +1,10 @@
+{
+  "name": "exampulse-web-app",
+  "version": "1.0.0",
+  "description": "3-Month Multi-Subject Daily Exam Prep & Time-Allotment Web Application",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests/run-tests.mjs"
+  }
+}
